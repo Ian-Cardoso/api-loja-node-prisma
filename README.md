@@ -1,5 +1,7 @@
 # CRUD de Produtos e Categorias
 
+![CI](https://github.com/Ian-Cardoso/Crud/actions/workflows/ci.yml/badge.svg)
+
 API REST feita com **Node.js**, **Express 5** e **Prisma** (PostgreSQL) para gerenciar produtos e suas categorias.
 
 ## Tecnologias
