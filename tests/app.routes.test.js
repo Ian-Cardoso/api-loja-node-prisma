@@ -1,6 +1,9 @@
 import { describe, it, expect } from 'vitest'
 import request from 'supertest'
 import { app } from '../src/app.js'
+import { describe, it, expect, vi } from 'vitest'
+
+vi.mock('../src/lib/prisma.js')
 
 vi.mock('../src/lib/prisma.js')
 
